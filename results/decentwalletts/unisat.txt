@@ -1,0 +1,6 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/UniSat_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| sign thrive real crawl shell pact find say reason uphold fade fee
+| Address............| bc1p9j7lwjw5fj858j7a7d5jma39pxkfd7tjcx3tucthxx660wpqhtnqkp807u
+

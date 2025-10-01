@@ -1,0 +1,576 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/MetaMask_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| thrive thumb myself shift agree beauty elephant song edge believe worry draft
+| Address............| 0x316454173e790ef47c47e5adddf0e748b67c3e29
+| Address............| 0x1582ad4e5235479f9265e22553e06126d9f68019
+| Address............| 0x378a83e012338d624dbd693dec4056498aa6d970
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/MetaMask_Chrome_Profile 2
+| Password...........| 10132015
+| Mnemonic...........| thrive thumb myself shift agree beauty elephant song edge believe worry draft
+| Address............| 0x378a83e012338d624dbd693dec4056498aa6d970
+| Address............| 0x1582ad4e5235479f9265e22553e06126d9f68019
+| Address............| 0x316454173e790ef47c47e5adddf0e748b67c3e29
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARMHS441DHG30HXW3NVRP6ZVJQXVEIDBQ_2025-05-14 38-83-00/Wallets/MetaMask_Chrome_Default
+| Password...........| Catalinaybruno123
+| Mnemonic...........| setup find anger brush orbit rail desk favorite club runway flame priority
+| Address............| 0x1b4ff5526b1044452374f35fbab798d56f8d0a2b
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/CMQ9ZRFGV3VQJIFTHO20D76PP2EI9MBX5_2025-05-22 86-89-32/Wallets/MetaMask_Chrome_Default
+| Password...........| P@55w0rd$$
+| Mnemonic...........| saddle cheese sea future clinic agent front upgrade tennis industry science essence
+| Address............| 0xdecb309e82714488231db047ceb8c5b79c87a416
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARMHS441DHG30HXW3NVRP6ZVJQXVEIDBQ_2025-05-14 38-83-00/Wallets/MetaMask_Opera_Default
+| Password...........| Akasa123
+| Mnemonic...........| artwork sing hint first diary road volcano couch acquire strong entire margin
+| Address............| 0x4e4c357b78de43898359a5917e3ceb1f71a6be94
+| Address............| 0x0b3498c25626e9263ec7e8ca1b0c9b4c4efa799f
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-INB4IJ4Z8I85YLUFB9REN9QQW4TKHW6U6_2025_09_24T18_80_43_038864/Wallets/MetaMask_Opera GX Stable_Opera GX Stable
+| Password...........| manish@0143
+| Mnemonic...........| motor flash jacket nature move hard luggage tongue orange trigger elder night
+| Address............| 0xa804fe46077d1a835fa84f9db00ff60dbbd45d28
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-US1V2T4OI8TQIJZYUQ6L1KQVFMENIF0F6_2025_09_24T13_04_79_747624/Wallets/MetaMask_Chrome_Default
+| Password...........| Babylion2013
+| Mnemonic...........| observe never brave swear aunt style soldier unusual sting valid apology exile
+| Address............| 6DeYMhMu54eZMBA4tJDvsE6aFCEVC6zLkzKDcjvpeYhP
+| Address............| 0x03eef8a1df301cc91a4c0bb134d528d5384bc408
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-PT0VYVS7KCYNTS2W8D4ZSIJUNUKFY97A5_2025_09_24T14_79_08_317050/Wallets/MetaMask_Brave_Default
+| Password...........| Pedrosilva13.
+| Mnemonic...........| tonight slide shadow ski snack fee govern other near portion agree magic
+| Address............| 0x79f08f55446ff0ec7671624e3ed7cc09a36badd2
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/CMQ9ZRFGV3VQJIFTHO20D76PP2EI9MBX5_2025-05-22 86-89-32/Wallets/MetaMask_Edge_Default
+| Password...........| P@55w0rd
+| Mnemonic...........| cause slice harvest seek party urge crater end pioneer sentence funny theory
+| Address............| 0x98dfa39ea5c83ccf00b8fd11f31c117990af16db
+| Address............| 0x0a3aa1a656bcf94605617d0fde675569fa14fedf
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARATCCXJ7F8Q4ZSKQS4TD9LBV90PGSK24_2025-05-14 33-91-84/Wallets/MetaMask_Chrome_Profile 1
+| Password...........| 36132045emi
+| Mnemonic...........| dice profit door kitten salt manage warfare meat aisle receive abandon scatter
+| Address............| 0xfe9d1f5b50a68dbc6f094ed511e8032f698e1f23
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/EG6KMLRGGBX9V7Z3GNPZUB1VT78AL86Z4_2025-05-14 26-96-34/Wallets/MetaMask_Edge_Default
+| Password...........| Ksmenomak@98
+| Mnemonic...........| account display chalk young shiver way glide series author trend firm sun
+| Address............| 0x8c2314ba7ddfa78ed81ada59ae9dd4e983ec2665
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/VEBKN77G2LURB81KTCKW25VB3XMJ1L1U8_2025-05-22 66-83-53/Wallets/MetaMask_Edge_Default
+| Password...........| Dasilva159!
+| Mnemonic...........| acoustic buddy session rice fringe brisk twist kingdom canvas what chapter green
+| Address............| 0x05037aefbde41d342b63280507fb371c50637055
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TRU1FT9JNTWUMWO9EJX886JE3UHVXN229_2025-05-22 91-86-93/Wallets/MetaMask_Chrome_Default
+| Password...........| 159951+Sefa
+| Mnemonic...........| inhale song luxury ability nothing unhappy rival ritual almost runway hunt speed
+| Address............| 0xe3b4cb28954e5f328a10e72748249c416b3f26e6
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/PH6U435XE1RJLFABFIZEKREP8N1GI07P6_2025-05-22 23-62-05/Wallets/MetaMask_Brave_Default
+| Password...........| Gintoki24!
+| Mnemonic...........| roof weekend margin walk welcome notice connect aerobic weapon bike crater client
+| Address............| 0xd461835f527cdd20b5e2d5791fe424c3035f56fa
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARATCCXJ7F8Q4ZSKQS4TD9LBV90PGSK24_2025-05-14 33-91-84/Wallets/Ronin Wallet_Chrome_Profile 1
+| Password...........| fb1bcdd9245b10d64ccd3d5a67b12e18ceb299c3187b72878c8e0345d511c9
+| Mnemonic...........| cattle despair still flight west expire document close net utility rather since
+| Address............| 0x1647eff029057cb4ae2e82768c6f4bb889b02f28
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Ronin Wallet_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| awesome salt change typical wreck bounce over indicate choice essay soft panic
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Sui_Edge_Default
+| Password...........| imperial nassauer
+| Mnemonic...........| family retire dignity position beyond diesel silent trophy parade crunch chair usual
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-INB4IJ4Z8I85YLUFB9REN9QQW4TKHW6U6_2025_09_24T18_80_43_038864/Wallets/Sui_Opera GX Stable_Opera GX Stable
+| Password...........| manish@0143
+| Mnemonic...........| small clinic interest vendor require salmon brush asthma kitchen either tomorrow wine
+| Address............| 0x46a0b1fd28ed850ffb5a8919bea9cad0ba61c83fbdfd0412575d1ce7b91ca59e
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Sui_Chrome_Default
+| Password...........| imperial nassauer
+| Mnemonic...........| family retire dignity position beyond diesel silent trophy parade crunch chair usual
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/PH6U435XE1RJLFABFIZEKREP8N1GI07P6_2025-05-22 23-62-05/Wallets/MetaMask_Brave_Default
+| Password...........| Gintoki24!
+| Mnemonic...........| roof weekend margin walk welcome notice connect aerobic weapon bike crater client
+| Address............| 0xd461835f527cdd20b5e2d5791fe424c3035f56fa
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-PT0VYVS7KCYNTS2W8D4ZSIJUNUKFY97A5_2025_09_24T14_79_08_317050/Wallets/MetaMask_Brave_Default
+| Password...........| Pedrosilva13.
+| Mnemonic...........| tonight slide shadow ski snack fee govern other near portion agree magic
+| Address............| 0x79f08f55446ff0ec7671624e3ed7cc09a36badd2
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Keplr_Edge_Default
+| Password...........| b'1Mperialism'
+| Mnemonic...........| promote also catalog crunch drastic machine trade lonely wreck night library mobile
+| Mnemonic...........| north rescue cycle spawn ice alter cabin tray confirm that rebel swamp swamp trend brief solution action helmet spirit lesson oyster typical hour exotic
+| Mnemonic...........| latin enroll fresh pluck drastic around lizard alone rose fit apart size
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Keplr_Chrome_Default
+| Password...........| b'1Mperialism'
+| Mnemonic...........| promote also catalog crunch drastic machine trade lonely wreck night library mobile
+| Mnemonic...........| north rescue cycle spawn ice alter cabin tray confirm that rebel swamp swamp trend brief solution action helmet spirit lesson oyster typical hour exotic
+| Mnemonic...........| latin enroll fresh pluck drastic around lizard alone rose fit apart size
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TR[TELEGRAM @PIXELCLOUD2]2025_09_25T14_28_59_307650/Wallets/Petra_Chrome_Default
+| Password...........| muley9070
+| Address............| 0x3be8e15c52d24122c5f01b83cd0c905784009233c6c8a8a54be448729a2e05ab
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Martian_Edge_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| peace quick goose planet remove novel little actress gate educate predict lawn
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Martian_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| peace quick goose planet remove novel little actress gate educate predict lawn
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/RS[TELEGRAM @PIXELCLOUD2]2025_09_25T15_26_29_901004/Wallets/Trust Wallet_Chrome_Default
+| Password...........| @Fasujevic69
+| Mnemonic...........| drama control vital drill knee doll goat cousin own easily report bottom
+| Address............| DMmx26QYPTZkE3FpbcrpHXJg2VLXag8Jq8
+| Address............| neutron1csev7k3lwnsawze0efuyuagakwyse39yjmxsc2
+| Address............| 0x9D3446A27F573ca8330FC684bA18ff3417b32Ff8
+| Address............| ak_y6gjEGNJaFDkS5FYiEw5Wz1jofJojRo8MCR5D3PiMGvc3cDcH
+| Address............| HbyFLquZvCY8f1xqK4spqmR75PGj758x12vEoXp4UXRuYvA
+| Address............| 93a438d2797f7a58c002919e404f6cbe8110e31e0cb915a844e59fc7b6c31fe4
+| Address............| oasis1qqxmz00uzzhgdcxqhmu4t3la66tsc6pemuas9w0s
+| Address............| bitcoincash:qz2zpc4rxqmkdfwevyxkh52mak7p5ypeg53qc35szt
+| Address............| B1PLiCnvyHJ2uuViYtNLH77UeFV237pcR8Y1jdLUVrBH
+| Address............| io1y633mj6mwh0tf69hz80vqxcjl424c2d7ec6qzv
+| Address............| f1jlefb5wijb5kxabw4xkh55e2zkagcwdmqmlhf7q
+| Address............| ffa1a6fbcc3c59c8a2f80a171107136ca472e89930ad5f9263827ac4a2fb57dd
+| Address............| EOS6JgNN6rCRs4D3boAdZq1L73dS3Rk94YPrsjXLHLwyTn9954qcT
+| Address............| XehSxv39zqhYLyWHVUdLQ5U8zAo85M1xGK
+| Address............| 0x2b66139A9Fd3dC7A1440d63A0408B5f50D20520b
+| Address............| UQD__oBB8C6ExLo_8NZaFuBU6xUh9AslFvRCP-hZKVgpkD8w
+| Address............| btg1q366x8a6x30glkvqpsyl3gjpsjtf036ktneqk0j
+| Address............| 0x04EdCCF7a9B1a562859a87699e65cF019BCB80a8
+| Address............| kava1unrhjvt6m7g7hyndlrdzx9tqypn8f245s0uu3a
+| Address............| tbnb1a33kcfa8rcryrfsu85tgvd2xfxe9tx6jgmv7tf
+| Address............| stride1csev7k3lwnsawze0efuyuagakwyse39y400wkp
+| Address............| bnb1a33kcfa8rcryrfsu85tgvd2xfxe9tx6jxw96tc
+| Address............| 0x26a31DCB5B75DEb4e8B711deC01B12fD555C29be
+| Address............| 0x3BB444cf7B13772a06eeBFCcc63799f3d54C2F6a
+| Address............| GA3RFO6YAH7TTOVGJKTAZ6WJVZN5QU2YLUC7CJ32WKDMH7ZMXAGCHKQB
+| Address............| terra1krust32e6kvxnfvud2k7kxlwpdvrygtyjhnj2l
+| Address............| TL6riLY3U5KKddHx1YsAxTXMF1ujCm6nu5
+| Address............| grs1qyyxtcwnnkvhs96muylzc0x780650y048ma9dhj
+| Address............| 0x9f100A825E785B70823854C123BBC6D69826c8Bc
+| Address............| addr1qyval6wtejdaazdlu5jw99wmjfj6d3w0ec8z6lugnzptddshtfw38k25arexut08lwq77su82uq9pcleu7wuzsw40vhsh0whdg
+| Address............| 0xb2efCB56B38774DC527F65712186E99FB7e502B8
+| Address............| AZ83333xBVuhFyyUNVLBzQKJDz7WKYK75z
+| Address............| t1cZs66A3G2t3SRdAAbXFMC7owAH6tYun2q
+| Address............| hx31d5d023e52c32975dd0a83d35e97d87a7e80993
+| Address............| cro1ayg0zckjadhjzwn6ya9rc6a96efljr89dwvghl
+| Address............| DsTnKXuNzUxYTK5vQEKDx83AuQz9DCRutGu
+| Address............| 3PQg5XUiem7RqSDexaiq97zYkHZEhhut84F
+| Address............| a9YShYnzbZUw4ggBcsxjsrWzS3CmHEbjwi
+| Address............| ARHvBgqxNumsfLzeZe4bpcCRJHjv93gJne
+| Address............| 0x9e38ee7871eb4e4839d8aed12671d8037b79a6108f2750272c1470bd629e2194
+| Address............| juno1csev7k3lwnsawze0efuyuagakwyse39yqkvf93
+| Address............| NQ56 QDUJ 5823 MPDN N5HD L346 QS3F 1HAC BNPC
+| Address............| osmo1csev7k3lwnsawze0efuyuagakwyse39y7luz5l
+| Address............| cosmos1csev7k3lwnsawze0efuyuagakwyse39yky0jzd
+| Address............| 0x96Dcbb03BaF47A0f520C00F312f3E1bAa0256565
+| Address............| zil1j3333yeu9vlv96lfe36z0yvs2tcvlr5zy5jhue
+| Address............| NULSd6HgZ3W9UL8S4hjpgf3oWKhv7tiaehGtN
+| Address............| n1HZkncGxs2RDFSA33dwmHAJh5fUWhw4CHs
+| Address............| 0xa0224c2a7f1db7e2b3222472346d3a1c0db281df036fa185f38171573290e0eb
+| Address............| tz1WH2Z4sR1uyaxbubWRGKqMbk4YUhg81Pfa
+| Address............| ckb1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqwp6nvhnaujx2y38r046xuy4jmntrptfrstae3np
+| Address............| ecash:qp7q9qecd07t8kn6hcpaescmes3g8c6ylvxm338k6t
+| Address............| zeta1kthuk44nsa6dc5nlv4cjrphfn7m72q4cwgc8r8
+| Address............| QQz9iKPtq3mH4cF5uRwgZzMmBdU7JMj9sZ
+| Address............| evmos1kthuk44nsa6dc5nlv4cjrphfn7m72q4c6d8url
+| Address............| band1w3xwvjfmecjel6w46y9l6rpu5ywzmpsazkeay2
+| Address............| bluzelle16vwqe0dckgksatwk8lqhwy5nvlded2u6584362
+| Address............| 153nXJWdWodCCWfAzC9EX5Qjogp3bKHh4o8xZCXaTkAsnm3T
+| Address............| erd17jwsej3c82hfqzxxdm6al03rrfghv3e3euj6mxptchfzwrxvw7hqlvgq8n
+| Address............| FIO6Qk9QXLG8CwNaQMpbhsbkWkVjd91hX2yq2DUpVJXKijECuXbzD
+| Address............| sei1csev7k3lwnsawze0efuyuagakwyse39ymg7yyv
+| Address............| agoric1sacta7gljheu40zm699crpw6gu0gwdq095ztua
+| Address............| MCs1JEEmieKWuaR8nmsPN1bsFVHmtySttT
+| Address............| nano_1cwtqmrsqojknx8et96bkd33xzbrzbg5not6g9d1zou15jqznwjmz33qzpaf
+| Address............| stars1csev7k3lwnsawze0efuyuagakwyse39yzcc0fu
+| Address............| dgb1q4496sua0a9rh0r2fdwmf9ps7jwegyad2kymdx0
+| Address............| 0xc7f7751f4fcbf55264994d3df7d045f1e774aba4aaf3f1ec274ce77a418de5ee
+| Address............| t1SXe41rn8eXvQ7rocFuSH9n3b9xGgvdQUe
+| Address............| RPU7jRDC4pXguJZ5qBK7Zdccx2QiL9KWaB
+| Address............| 0x7E4a6dd1EbF948930978C157c49312e497cC678F
+| Address............| axelar1csev7k3lwnsawze0efuyuagakwyse39yj2e6fv
+| Address............| 0xBc6890f18E9a4152c8C726f91E5E8cDBd9a07a46
+| Address............| via1qau4tfnda09l3rfe7888z24pzdnauvlvtvwcgjm
+| Address............| ltc1qruqwjff6psr897uar6wkl8n0qlk6072l7lahm0
+| Address............| one1eqj9lwu8cx4p4fktjxnc7rw8ye4n32xpz0kzlf
+| Address............| thor1sa0tn6k857s6rlc8qf6fdsh86fepvt3x2x0c3r
+| Address............| rKciJjyMj4FVTWBiSDDgcR7PPUJcD3N8Yx
+| Address............| GCMYPV3PXHFC3B4FYROUTMAJJOMNQHS3NMFY5JZUH5C6VI3KHSUS74U2
+| Address............| ZEMGENIG4AMXLHBAPACMNAFVLBDCJWJ7O5Y27VJS3ZN3CQEXYFJGBDI7LM
+| Address............| bc1qvqmamh2n283aprp5xzzlstjkczhx3q993mru43
+| Address............| 0xb630A928895700Ba05E4B6F7CE6E4432Ab4645EB
+| Address............| 0:51ce26f466b765793f7f8b34bd9aed424edb8b51a18ea9754329f964cdc23285
+| Address............| akash1csev7k3lwnsawze0efuyuagakwyse39ymlz4mh
+| Address............| inj1kthuk44nsa6dc5nlv4cjrphfn7m72q4cj9pkt0
+| Address............| ronin:b2efCB56B38774DC527F65712186E99FB7e502B8
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/GPWVJ8HO7QDQ4FQF5GDBUTA3QV499UCC5_2025-05-22 28-16-73/Wallets/Trust Wallet_Brave_Default
+| Password...........| @Boxtayte971
+| Mnemonic...........| tiny fashion jelly dog rigid unaware social oyster parrot envelope rescue stadium
+| Address............| 0x7b441782787985454eAea8966e42f6f2588Ab6fB
+| Address............| io1622lnde86waq8f0s5zamzq6p5vzfd3e2aw7ywe
+| Address............| CyxGfLhzS9R2UacwZD8qwotuW6jQhj17V8RBCBWiRaD7HWr
+| Address............| rQnKmE7zEoBZNtqiuGEKaztiPQMF7oYt7D
+| Address............| akash1mqlpa64uxfch780vrf7u4q7f9tvaqv3mvyhxjm
+| Address............| NULSd6HghE4c6VvKD1VB4o5BJL6uTuC885PZL
+| Address............| inj1e2zl9p7fjz6vm3397nvky09p9nfss9ce9hzjne
+| Address............| neutron1mqlpa64uxfch780vrf7u4q7f9tvaqv3m9qnr3x
+| Address............| f1pjsoewikd2yfgbmpdmqe4tg4zxlzsmoofp6hjjy
+| Address............| hx26e38998d1ea437f6f160d11504d1168775327ad
+| Address............| kava1z27rc300lmau9kd8w4h20qsh5mjuef3ngwekug
+| Address............| UQALtrv48o-j6amgzTeQ6RgmjvnEY9hOUQIY2H47d0D1iOgb
+| Address............| AR4xobzBNntrqg7UqEuHFkMMuRupFKj98R
+| Address............| ltc1qkr9xwuqme68g2gaw0f993ms4hp4p33vgescx7h
+| Address............| bnb1h9h7ymfy8rtwejtmfqgp6jjkc97rqcjapc29ej
+| Address............| 87a0f6163d9f8585f21a6c1748ae5ef0fc2ce03697e29821067799155ccffdf8
+| Address............| ak_QgRN2XYjUH9B9v4m6EU4mV44oH23kqL8uhz3nkMUBJxG3xUvW
+| Address............| oasis1qz4rhgawmzzs89dv3h3h2k2nxvds33nj6gy0zpdk
+| Address............| n1Yfw7EUGqAr3CE12fG2zGw6tPA7v1WfHSE
+| Address............| agoric1qp4w6kn2gfgcg7hf2udvr884ktt363xl20v59h
+| Address............| osmo1mqlpa64uxfch780vrf7u4q7f9tvaqv3mfyf3an
+| Address............| bitcoincash:qp2ezfcekgvhajkp03f03keyaqrhsw6cmq2xyd9x40
+| Address............| ckb1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqdtl5rxms5pywe7syvy75etsfm2gajc6acp2cy7v
+| Address............| band1n027zrqcw2086kj2pkf0ksrkt04e0448rcfeh3
+| Address............| 0:9618178b10e6a489d84a2f9bc6faf5ef0ae53a6def3259b8e1c1f61fe5e7359f
+| Address............| 0x586C43CF98FA55b3421BedAc2c684850D3c78c24
+| Address............| 0x0320c6FcEb9C5b514Fbb0b306F7F6d0Ba32c5553
+| Address............| 0xA0A2D8841fC57f24258b2EDbcd98b2e893bd0B9b
+| Address............| tz1QLdFDqn6cDdS8wNuSdSzDtPCuMXCs2ozr
+| Address............| one186jwa69f5wyp9ylmvfnv0vsnyruftderaxn64f
+| Address............| DDsYYsdtad1NiNz81MPYATYDs1z2kHdR4q
+| Address............| t1PdXTSYCNx5bqs9Ny3Y6siMgS9oP1jD82Z
+| Address............| 0x859A552474B334168e309381EBE6b240A50b47a9
+| Address............| aGkrWXqSqsMTjqivtn4h3hw2DMeUxPuXcL
+| Address............| addr1q8lcqyz72dexz26khphdndq7m4f95guv5u09l8w296tqjl3ueglmfycaes3v87mytvj98wudvh0hks798y25xhjkr58qzxa5yk
+| Address............| 3PHoCLiHvZDE2oUg2RYn5ykt5sfAYsvAhf9
+| Address............| axelar1mqlpa64uxfch780vrf7u4q7f9tvaqv3m93vfqq
+| Address............| MRPK66ykpkx66MNb1E3RDC6pEX2LwGhPt6
+| Address............| juno1mqlpa64uxfch780vrf7u4q7f9tvaqv3mhde6va
+| Address............| evmos1e2zl9p7fjz6vm3397nvky09p9nfss9cedlycmf
+| Address............| t1atbLWMcJUjcK1Vc472dShVQApdHhfefr1
+| Address............| 0x4e6ff648Cf75790185B7a0B18210f1cA90DcC42f
+| Address............| thor1nmew2v7a7vtcz6q2xgkkflmygf2fev0nqtxutv
+| Address............| c02c8e6d647e9e3ed0f952af2e81fca7b95a8cc5bcbd3ba8d2c2fe2540ffe0d8
+| Address............| tbnb1h9h7ymfy8rtwejtmfqgp6jjkc97rqcja0drper
+| Address............| 0xd295f9B727D3bA03A5f0A0BBb10341A30496C72a
+| Address............| Xi72KpP3uN93ZbQZSnvxZirxHvb9z5EPBa
+| Address............| cosmos1mqlpa64uxfch780vrf7u4q7f9tvaqv3mpl6ptp
+| Address............| via1qjmegre87v5unv3ckzfmwldfwzevqhutt3m548m
+| Address............| Dse2xCe8wcsrBeySqDW8RroDxnq3MbJJVSp
+| Address............| 4MGCs9h7pgXsPc3rnxYUox9kuZSqtyd5z3RFPZWTWwKK
+| Address............| RVbhw3H94zkjhTznzRfbogNduoTgQEvFUP
+| Address............| grs1qpfyxxr4a5caacz5udgh6j4llgr82zc8zwa3xjr
+| Address............| bc1qqlf80lg6z9g8yuq8s3hh7nrwgvpuq5zyt0sef7
+| Address............| FIO7shXzxjYqR6ZaavwsZb2kZ3WpPk3zC6C9FLry8NnwH8XnD8KcD
+| Address............| terra1wxr06dzzulm9rz32ue0e5ld4xusncj48txwp06
+| Address............| zeta1e2zl9p7fjz6vm3397nvky09p9nfss9cee6mrm3
+| Address............| bluzelle1tzpef9hcs8rzwelgmnx54jya7jvfn0asef3zqh
+| Address............| QYe25N3tFEfySrnjJtthmVpFDd5UwoZqxG
+| Address............| 0x29CC36E89D0c8aA6eEaB7A01F7989Ec4f920a3B5
+| Address............| cro1tt44y30epvxa9hev4n74x8adkp0nwkq4dkaqkj
+| Address............| stars1mqlpa64uxfch780vrf7u4q7f9tvaqv3m4rduqs
+| Address............| TEqfvFLd3mKps8tD4T4syLnteTqPp5vbzz
+| Address............| btg1qmqafggj8459rj5ykv4u4nqrlzm4qc27wwr638h
+| Address............| ronin:cA85F287C990B4cDc625f4D9623CA12cd3081719
+| Address............| 0xcA85F287C990B4cDc625f4D9623CA12cd3081719
+| Address............| 0x7a55ca8228617bb7dba0254f4eec9ddc5911882c66de59956614b2583c23f06e
+| Address............| GC7SRSULZLZG2KPCI6O5Y6S3MD3G2TMCFE4H62GGWYLUEOEBE75DIOBY
+| Address............| sei1mqlpa64uxfch780vrf7u4q7f9tvaqv3mvnthdq
+| Address............| 16MDpdpGxaY4pLM8tQUjx3N6DeFg1yYTsZXd1ToBnsMngsvS
+| Address............| nano_3xon6sm5g6iyfoan1dcn1ebqwsa6wpmhrh63h4qbaubssfw8bipam6gdg5jg
+| Address............| GBLUTF5EUEMCHRAU6KLJ72W4LCKYLXUBB7UCFPQNV53JAIBYKCXBR2IG
+| Address............| 0xb75eE57c1F567468D61A15f6cd2E9B713a7496AC
+| Address............| V2RSEWOIJYBK32VUVJZNCUBIRLJD3H2EQKCLJDPQON4CJWVV5UJBCBLAXA
+| Address............| ecash:qr5rul7dk4l0jdftur5n42thz6mwd47h4gpd3gn3h0
+| Address............| zil1269xmywfy0w4q3xquyp04hrle5rm9q6zasau4y
+| Address............| dgb1qlj2jelgwj9a08ga68zykr8k0yw05g72jvg787d
+| Address............| EOS7sViy4LudJU4sCem6saXdik3xkiRXCBc364B3M2j6rwnTCqHZn
+| Address............| AQem8fGPXu16XehEBuAiAgBtVA56cJu55X
+| Address............| stride1mqlpa64uxfch780vrf7u4q7f9tvaqv3mz56ald
+| Address............| 0xefe7ed850762d21b2c9debfd03d2a565991246532707c679dbb1b3ce6451359c
+| Address............| 0xa0bd728b24f0bae1566dd8a04253d3d7315d4897afabc7eb95a8092e424b4a8a
+| Address............| erd1kycmld072gdzculeynmxa2duu55lsefhcqepgys6nyj5ewpaakqs3u8trp
+| Address............| NQ48 QNXM JX5F JGHK JJRX EAKU 7TBF K2FF Y4HV
+| Address............| 0xF67b021c201451B45b95713973bE1b844bC5A0dd
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TR[TELEGRAM @PIXELCLOUD2]2025_09_25T14_28_59_307650/Wallets/Trust Wallet_Chrome_Default
+| Password...........| Muley9070_
+| Mnemonic...........| burden wave spoon domain gather dress canoe island hurdle flash bracket decrease
+| Address............| TDRQr3PGSRnhpXxjSduDzFeQ2cggvwGW14
+| Address............| 0x6aAECeEd269b57F1050e6dd66a197057A72eDE25
+| Address............| GDWFGRLUIZVLS7NLHHAXOOOIFH6O55OHZKE75JNIGINJO5DPOJ6VDWWB
+| Address............| ronin:bDcA7CF2665A9960346b6704d94a12b8CC20D754
+| Address............| AaqBbmbzAdniCEFi4qUanwvZuyHonhv6gb
+| Address............| XwhsR8CiAqnok2TxeyF5iqMi2scgojt78T
+| Address............| oasis1qpelkksljuy0zatn3tdqmq3u2a2h4yle3s654f7f
+| Address............| 0x2e248B6FC88881bced37bfD31D7cD04a41eC3251
+| Address............| QNCnGJ4MmoJPs1tx8g8dEwTzNjNME8G1tH
+| Address............| faf23d1d2774db4315603c858643905d8d04a26b7ce4e318a1a54a1c712ba763
+| Address............| ltc1qtr3gtduv40phw8flasddumw0zfz97ca2rr4v5k
+| Address............| FIO7TPUtvQ3nPSehnx11Zj3djFZp5ZD2jEpPxRsp7sgCNgUxXrhVX
+| Address............| sei1xvh3g8sewn9mpj9xqnahms332nvy20prap9u2q
+| Address............| 0:0a80670a88043557732eee9afe987a647d2954c695ba9bb10c4f07b39ce93ce9
+| Address............| via1qpxta4de7tay2gws4zkrfazxegud6raq2chvj8k
+| Address............| t1gA4C9XoTo2j6qYeARN6cZce1CDRFzy41j
+| Address............| 0xf4116BC84cb60d3D8f0E2e6d7661bd6172D994A8
+| Address............| agoric1hj3hxvkacmnlqpy2mtaxhqtfvq3adal4djtz2q
+| Address............| 0x45B664Ed83018cc92D6b718639e943F702347853
+| Address............| ecash:qqqgmjpncsd0403q92l57az5vlqxz3avn5zhj96p84
+| Address............| axelar1xvh3g8sewn9mpj9xqnahms332nvy20pr5rzz8q
+| Address............| GK8Z3AHyo8fixKEZqwK1mro3P7Jk9gYnp2ifTCfcS4M2tvc
+| Address............| ak_ZR3UwzxCg9hW5hC3F9TSTHq4AUBUY8nikFEPFsyJb5CfT79bY
+| Address............| 0xbDcA7CF2665A9960346b6704d94a12b8CC20D754
+| Address............| bluzelle1dxy0qjnfdhr60mnz0t2gwsu4dkze4st5zzvegj
+| Address............| evmos1hh98eunxt2vkqdrtvuzdjjsjhrxzp465sp26fv
+| Address............| terra1lvxaaqpvnhfwauxtx9vwux530d0hrgzh9p2t27
+| Address............| bnb1gucn9qtevqak966sk3mzkmgh4xrznvc0u7xw0f
+| Address............| NQ21 FJ9J 765C NNT3 2DQ8 96TV LDA5 XJUE LF8D
+| Address............| 0xa05f45354207fe3a492f4597b43bc57f17dd6ffbbab64f8a7cc393a6fef891f1
+| Address............| osmo1xvh3g8sewn9mpj9xqnahms332nvy20prck866n
+| Address............| grs1qfyvuhch3lwtsmljkf5pvfwhd5qrtknkmak0te8
+| Address............| UQCQptESNiDfVA2eFgPgmQ874pt6Y4tRAiqBncW0NHBTvl9U
+| Address............| cosmos1xvh3g8sewn9mpj9xqnahms332nvy20prsd52vp
+| Address............| GAVFGQAYBPBUGGYCL3P7ATEAI7G3D4R2HA6UIJA7ZWVXPZDJBXSYW7EP
+| Address............| inj1hh98eunxt2vkqdrtvuzdjjsjhrxzp465cfvspu
+| Address............| band1ckklydgeneenfy6qv2dc4pn9w9q5afkcjv2r9r
+| Address............| hx7b222cf248126809f032571e0d6424a5142190c6
+| Address............| bitcoincash:qr97guhwk0nn2a0pcezuuznflav78lqf6st8gtavy4
+| Address............| MALQXq1wWfzDXFGx4qKzF7NxzTxCxEVjy9
+| Address............| addr1q9j8tyusgkqkcynmgnpvy5395ctamfvz68kpkedjq4vlhn3qz6txvr34pgv3avqpjsxqp3zrdr00jpsdxqvtxgnvxgtqpt8a42
+| Address............| juno1xvh3g8sewn9mpj9xqnahms332nvy20prxlh3ta
+| Address............| tbnb1gucn9qtevqak966sk3mzkmgh4xrznvc0jt020c
+| Address............| nano_3hxg6usixphqxjbunhecf6nmz3bgxygtacb9ofd69dnt5tbubiswe4c16mok
+| Address............| Ae1Jom5Y1ViiXC1sHfVd4PkkQjiACFE9qP
+| Address............| EOS7kHJfkYhpYPNKePjzZLB7xFZW7Vx8KiPfFvKjNUwBNgCnAS6LZ
+| Address............| thor17cj54587rdnj73qsct267azvzclyhk6axpulfu
+| Address............| RGQBd1vgGd2tqveQ538nrJRwEQn19npXX4
+| Address............| 0x221298E427116Eb303B56470Fd5dF3d744caf12b
+| Address............| 4fea976799350fbeabc3445840698ae7907fa7ca136be4b47fbc1bcf06a12163
+| Address............| 0x9D91B9a13fE3FC5B290e255C5B2370858712518B
+| Address............| zil1d2afrsgqqc6atyc5hq8xulhy06y2e76vnf2s3v
+| Address............| t1b2bwWWCBazi47o8G2WbW7o84nQgRs9HXG
+| Address............| Da64BBmkkJEhVWvNTJwwPbB2bWdBNxkQXuwWgdy7CoWw
+| Address............| kava1k4v8ntz52dxc0266s87kzmrnmr6ad0f6mnpf70
+| Address............| erd1jqlu9h6uawe9r8hsnlqcyl4yw2vwfq76alqvdf0smn97q738zu3sh25u03
+| Address............| n1Lc5MSzr5XywYxB8e5WMnLntSJQyBEQbxi
+| Address............| zeta1hh98eunxt2vkqdrtvuzdjjsjhrxzp465yy4pf5
+| Address............| stars1xvh3g8sewn9mpj9xqnahms332nvy20pry3rh8s
+| Address............| NULSd6HgWD8MeQEjLxkuVKqRdq2KQz7opCGGg
+| Address............| akash1xvh3g8sewn9mpj9xqnahms332nvy20praked4m
+| Address............| bc1q4qn2dgcz6nm49smh0mft4748dagn88wmg8uxhu
+| Address............| DsRMrCvKPWcpPN9x8SBbu63vBvhZqSoc7oD
+| Address............| one1nk64lkcc9tj4l0asulsvmnlnzr42rx72qq4v2n
+| Address............| stride1xvh3g8sewn9mpj9xqnahms332nvy20prnx5kcd
+| Address............| 16YAdVmV1QyTruZiuVYnDKFKiTDd4ZQVvAzmqfeM5YwGTvNp
+| Address............| cro13l02vvrv2apr9ycyxj57wet4sl8muxm2aka4rv
+| Address............| ckb1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq26wstw9dh8hkwx95nzwd0mhfp4ajdd9tswa002p
+| Address............| 0x1f91d26b422e4edbc269295b59abb387d0d316deecfec38b268d942d2a54e6d0
+| Address............| 36IUXCB7XX3LUGKXESAN2UBNNRL2AUETSGQSRF4HQDLVW6K6AFKEZNB56E
+| Address............| a8jBFjQ4jF6VJQkN6BEZhdvjsTsf98xc2P
+| Address............| 0x14ED87911d308f40D24767D86D527373a20aad81
+| Address............| io19cjgkm7g3zqmemfhhlf36lxsffq7cvj3herkjk
+| Address............| tz1bzFhrQdey9Ugr6QA7HaYzVo46tX1yRsGj
+| Address............| f12f6i646uzxt3zy7dlui5g4vr4njob53hleukt6q
+| Address............| 0x9D3c7CD78eF2896f0dD0aa1D6f2896E1F8546d6D
+| Address............| btg1qnnrn0kj39canlndjfkul9pzdclpwrzga0fuyma
+| Address............| DT3yMk68W1sNt4bDyRpWBrGydcv2eFyLfJ
+| Address............| 0x179eC8186727C97ebB98d26210702Db556daF33C
+| Address............| 0x59c76ce4c0f08fb7f0b86b670A7B050863B05af5
+| Address............| 3P2W7H6ywmiGJpvzAymqC6m7FvTDWvjtnas
+| Address............| rYkMZqXLKyXR2z3dJTHjbJsMxJ6YJbqnp
+| Address............| neutron1xvh3g8sewn9mpj9xqnahms332nvy20pr5jagkx
+| Address............| dgb1qp5wt5z35r74836nrgd7xkjf9urpjcmmpfzvv7v
+| Address............| 0x53839a927a8ff73ea30daa63c19f1ae378cfaadd990d34f579dde93d48fc9794
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/NZ[TELEGRAM @PIXELCLOUD2]2025_09_25T13_34_56_053088/Wallets/Phantom_Chrome_Default
+| Password...........| roman//26
+| Mnemonic...........| vendor anxiety ladder pause drink area actor ankle enrich disorder urge sample
+| Address............| bc1qvxgg2vrpazfr9ctzeut7dzhscs8hcuahux6u0q
+| Address............| tb1ptlymtjdg4lnmveh82566mtex4uynkpwcp8w3fw6gl6r8gxeusmwssnm8rf
+| Address............| H9UWP86pyUqNJtN2v2d8B84Z6wvgd8r7a3KmBZdmHo2P
+| Address............| 0xc9Bb31414D0C0DeD1873C3858233e5fcE5039AfD
+| Address............| bc1ptlymtjdg4lnmveh82566mtex4uynkpwcp8w3fw6gl6r8gxeusmws8mdgex
+| Address............| tb1qvxgg2vrpazfr9ctzeut7dzhscs8hcuahkqp05n
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Phantom_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| concert sentence search wise secret weasel rural affair harsh engine market true
+| Address............| 0xA9e3bb0127284b64cB05867C6AC1d3D5A37b689b
+| Address............| tb1q2s8akdjsc797dzrge6al25fldcul9gtyafkvqz
+| Address............| 9oWrqYgALESSy3Czeqj4dzBJyt3954T1zfy83X78SWpm
+| Address............| bc1q2s8akdjsc797dzrge6al25fldcul9gtyh0dlm3
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/BE[TELEGRAM @PIXELCLOUD2]2025_09_25T12_25_23_289688/Wallets/Phantom_Chrome_Default
+| Password...........| 12@Hueco@2006
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/VEBKN77G2LURB81KTCKW25VB3XMJ1L1U8_2025-05-22 66-83-53/Wallets/Phantom_Edge_Default
+| Password...........| Dasilva159!
+| Mnemonic...........| acoustic buddy session rice fringe brisk twist kingdom canvas what chapter green
+| Address............| bc1pk9xygs90252hf39p0vsuer3k6vgtstd23xpsvq20dmqkwtpcvjnswd5uhm
+| Address............| 0x05037aEfbDE41D342B63280507fb371C50637055
+| Address............| bc1q3vxrr3me62r235avz03f0e823le9254s2rr9jw
+| Address............| tb1pk9xygs90252hf39p0vsuer3k6vgtstd23xpsvq20dmqkwtpcvjnse9znd5
+| Address............| tb1q3vxrr3me62r235avz03f0e823le9254sq9ckfa
+| Address............| 77AQAaoojouKnVC33cwbsGdEH7G36t8cQtQsK5qatgdm
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-ITFK1MQ0YF9Y7DIXROF5CVYXQDXO76C0I_2025_09_24T15_25_79_573722/Wallets/Phantom_Chrome_Profile 1
+| Password...........| Ayoubozzo1945@
+| Mnemonic...........| assault breeze fiber confirm abandon canvas caution include thunder just scrub broccoli
+| Address............| bc1q6mkg48l9lvsna3m8mzpgspaxtjlryup0udxz4x
+| Address............| tb1q6mkg48l9lvsna3m8mzpgspaxtjlryup0kta3w4
+| Address............| AgKrdhGFRJ5683oq1gkNGgDcqp72mhaoYACYfaMkVcvG
+| Address............| 0x9C9474251a1178ef7FB71E8A1466896c8bF5daa1
+| Address............| bc1p6slpwd7xx6s272vurv67ffmkmzwwxwaytrpu32duf93wfvldwyzsl8jd0r
+| Address............| tb1p6slpwd7xx6s272vurv67ffmkmzwwxwaytrpu32duf93wfvldwyzsg0yz4v
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/MKYHJA57A6BVMT2PVUE72CKJ50WGUGT8S_2025-05-22 84-80-15/Wallets/Phantom_Brave_Default
+| Password...........| gnojkoto123
+| Mnemonic...........| unveil timber salmon pear meat mail govern pulse pumpkin wing sentence lion
+| Address............| tb1qlk9gwge877kj08vqwz9qyfnfg9mpymfle5ykrq
+| Address............| 0xA8593f433f02d958D4383558E8DF9D2bBFF7555A
+| Address............| D8KiGkZabZJWYzgwS6b6pEqmujyrc8AtHG2VkQ2fpry9
+| Address............| bc1qlk9gwge877kj08vqwz9qyfnfg9mpymflnjl9cn
+| Address............| HzqhffLkj8SmP4BmG2WM8rgTHfGJ2EhGypwge7ik5NbX
+| Address............| bc1py4afszlmp33n2f000yu3av5mg39e69xa78tqcdvrenr07ttepcjq5jwmuj
+| Address............| bc1pwg3tmg3flcshalelxend2grk4kxgz90qv4kvmx98zxghnuc38pxs6ra6yt
+| Address............| bc1qmc57qtqfauz6h9hj46z5m9psykse6mxqetkpky
+| Address............| tb1qmc57qtqfauz6h9hj46z5m9psykse6mxqnddjdh
+| Address............| tb1pwg3tmg3flcshalelxend2grk4kxgz90qv4kvmx98zxghnuc38pxsdtt47y
+| Address............| 0x840a1019962365D59ABF0F10C435C03b22758953
+| Address............| tb1py4afszlmp33n2f000yu3av5mg39e69xa78tqcdvrenr07ttepcjqr6c5xa
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-US5ZQ2ZZX52QFQ9O637MZLX9067XLA50K_2025_09_24T11_91_23_376650/Wallets/Phantom_Edge_Default
+| Password...........| gghhjjkkll
+| Mnemonic...........| spring rely proud snake shine judge just south similar hungry donate tiny
+| Address............| tb1q2utg20e6kn2k8m6qh8fmg8zfn3r3jyu2n8x8pp
+| Address............| bc1q2utg20e6kn2k8m6qh8fmg8zfn3r3jyu2epa56j
+| Address............| bc1p7ams6sxpwz753tujwgucy3fpv2f7cguzt56td4v9jyexqys48kzqt7juzy
+| Address............| 0xb9f24Da7a3a120Ab81d79E50952eB697ac94d687
+| Address............| 227w2Rpa92vU3C7NMSasY2EgtUkukFAfpPMcvdT378Wt
+| Address............| tb1p7ams6sxpwz753tujwgucy3fpv2f7cguzt56td4v9jyexqys48kzqukynct
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-US5ZQ2ZZX52QFQ9O637MZLX9067XLA50K_2025_09_24T11_91_23_376650/Wallets/Phantom_Chrome_Default
+| Password...........| gghhjjkkll
+| Mnemonic...........| planet airport derive coconut ramp own frequent sheriff force swap team capable
+| Address............| bc1qzygf7em4lxkuhr23rm7v8e9nfnss84kwxdyyva
+| Address............| EDzG354EXWjcmzG9L7YFwzaJfqgKhRo7WrtL4nVApytJ
+| Address............| bc1qrpn7qfxd4hlr6hxpg8a0kkcyj6ht8tlr72jx2c
+| Address............| 0x23E3211671A9e6589367db24325154c27846A113
+| Address............| 0xe2c391C236d239C361198AF55fDfDb147D0AbaA7
+| Address............| tb1pa68fuc56lsmkyfex600a492ctgatumd6tm2e0840y2w07j5m9vnq7387ej
+| Address............| 5sSX8Vmm8BVLB5MwpNXuNqNBcGjgZjJGz5ZtDPBcSzNk
+| Address............| tb1qrpn7qfxd4hlr6hxpg8a0kkcyj6ht8tlr5vf43t
+| Address............| bc1pa68fuc56lsmkyfex600a492ctgatumd6tm2e0840y2w07j5m9vnqfe33ra
+| Address............| tb1qzygf7em4lxkuhr23rm7v8e9nfnss84kwvtlhhw
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-USB1S8EVEF01R3B75FID17FUSY6EN42IA_2025_09_24T18_17_14_227185/Wallets/Phantom_Chrome_Default
+| Password...........| 12911631Kg
+| Mnemonic...........| donor remind trim gym actual urge senior answer famous real travel tool
+| Address............| tb1qev58za95fym73ns5g4n284f0zmt7harxqltflx
+| Address............| 2SwHRcn3xcTcXdcMKQWRbkPr9Ucotxa3vtu1YdC6kteA
+| Address............| tb1qygthmnj7wa0pj6t3l2ycr77sm52nvmtk403adz
+| Address............| bc1qev58za95fym73ns5g4n284f0zmt7harx2es6y4
+| Address............| tb1pl4qpfnngwr344ggemgv2xzyql8x4x4czzyqs52rz7vdq7sv49vmslt9lul
+| Address............| bc1pqvae9rvd36w929z6lyufdnep54rh3vz3s43nf4d07t6ep26mxqlsca0kfh
+| Address............| tb1pqvae9rvd36w929z6lyufdnep54rh3vz3s43nf4d07t6ep26mxqls04eenc
+| Address............| 0xc848725D93D24E871f241A29E1f0eE9E38EA96b2
+| Address............| 0xE9dB8D743Ccb15C3631053e593FEb570034c4Dc9
+| Address............| bc1pl4qpfnngwr344ggemgv2xzyql8x4x4czzyqs52rz7vdq7sv49vmsgrnsxs
+| Address............| 2ogfxHwLiEKaEpeZUds1rzjyCXsRHw6AQvjkYtFzdYvb
+| Address............| bc1qygthmnj7wa0pj6t3l2ycr77sm52nvmtklf2wk3
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/AR[TELEGRAM @PIXELCLOUD2]2025_09_25T16_16_66_355812/Wallets/Phantom_Edge_Default
+| Password...........| H.Hidrogeno.1
+| Mnemonic...........| direct spread work thumb aunt must sense network slight story broken brick
+| Address............| HiCBSrNaVxrG3SGAss21jtnX19n9Xgs8yu9cBJEU5w3g
+| Address............| tb1pz7802tzagx7gcw49pv2247uy7yjp90ka5q9xm3jr9zdwa6uja86q062ymk
+| Address............| bc1qlzh9lns9w6mstacmw0p78a2lk7vv9z0pa4rhwn
+| Address............| bc1pz7802tzagx7gcw49pv2247uy7yjp90ka5q9xm3jr9zdwa6uja86qcjutpe
+| Address............| tb1qlzh9lns9w6mstacmw0p78a2lk7vv9z0phncy4q
+| Address............| 0x6c774bebF4b6Bb7793b0D984B29937A208497DaB
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/UniSat_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| sign thrive real crawl shell pact find say reason uphold fade fee
+| Address............| bc1p9j7lwjw5fj858j7a7d5jma39pxkfd7tjcx3tucthxx660wpqhtnqkp807u
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Rabby_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| thrive thumb myself shift agree beauty elephant song edge believe worry draft
+| Address............| 0x1582ad4e5235479f9265e22553e06126d9f68019
+| Address............| 0xb29e1ba26c6f5e04ec6b2a0972ff90c5ade20340
+| Address............| 0x47c7be8611d44199179b61aec0a21b3489fd5d0e
+| Address............| 0x378a83e012338d624dbd693dec4056498aa6d970
+| Address............| 0x316454173e790ef47c47e5adddf0e748b67c3e29
+| Address............| 0x0c3e0251ad1acef5d1d5c10194d6d431ddc42f22
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/SGI99HICXON2MQA3A5XRIDUWA6R81B8OH_2025-05-22 34-28-76/Wallets/Electrum/default_wallet
+| Password...........| kafb2394
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/BE[TELEGRAM @PIXELCLOUD2]2025_09_25T12_25_23_289688/Wallets/Electrum/default_wallet
+| Password...........| 12@Hueco@2006
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-RO2G2PAYB23MEB8AS8N51P94EUA5QJSAD_2025_09_24T16_03_27_807243/Wallets/Electrum/default_wallet
+| Password...........| Sebastian#11
+| Mnemonic...........| zprvAZt8xiWLJ8barupuxBkJDUB3sdWcSi1VrhA8UpNb9Bfv3hthJ2c4qUK85Lh8LsGpwMBUNDhCjiPXCHXwY2bNwX8V6TerUE2Y1vEUGYUqvNE
+

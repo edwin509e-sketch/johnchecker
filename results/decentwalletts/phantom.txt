@@ -1,0 +1,117 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/NZ[TELEGRAM @PIXELCLOUD2]2025_09_25T13_34_56_053088/Wallets/Phantom_Chrome_Default
+| Password...........| roman//26
+| Mnemonic...........| vendor anxiety ladder pause drink area actor ankle enrich disorder urge sample
+| Address............| bc1qvxgg2vrpazfr9ctzeut7dzhscs8hcuahux6u0q
+| Address............| tb1ptlymtjdg4lnmveh82566mtex4uynkpwcp8w3fw6gl6r8gxeusmwssnm8rf
+| Address............| H9UWP86pyUqNJtN2v2d8B84Z6wvgd8r7a3KmBZdmHo2P
+| Address............| 0xc9Bb31414D0C0DeD1873C3858233e5fcE5039AfD
+| Address............| bc1ptlymtjdg4lnmveh82566mtex4uynkpwcp8w3fw6gl6r8gxeusmws8mdgex
+| Address............| tb1qvxgg2vrpazfr9ctzeut7dzhscs8hcuahkqp05n
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Phantom_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| concert sentence search wise secret weasel rural affair harsh engine market true
+| Address............| 0xA9e3bb0127284b64cB05867C6AC1d3D5A37b689b
+| Address............| tb1q2s8akdjsc797dzrge6al25fldcul9gtyafkvqz
+| Address............| 9oWrqYgALESSy3Czeqj4dzBJyt3954T1zfy83X78SWpm
+| Address............| bc1q2s8akdjsc797dzrge6al25fldcul9gtyh0dlm3
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/BE[TELEGRAM @PIXELCLOUD2]2025_09_25T12_25_23_289688/Wallets/Phantom_Chrome_Default
+| Password...........| 12@Hueco@2006
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/VEBKN77G2LURB81KTCKW25VB3XMJ1L1U8_2025-05-22 66-83-53/Wallets/Phantom_Edge_Default
+| Password...........| Dasilva159!
+| Mnemonic...........| acoustic buddy session rice fringe brisk twist kingdom canvas what chapter green
+| Address............| bc1pk9xygs90252hf39p0vsuer3k6vgtstd23xpsvq20dmqkwtpcvjnswd5uhm
+| Address............| 0x05037aEfbDE41D342B63280507fb371C50637055
+| Address............| bc1q3vxrr3me62r235avz03f0e823le9254s2rr9jw
+| Address............| tb1pk9xygs90252hf39p0vsuer3k6vgtstd23xpsvq20dmqkwtpcvjnse9znd5
+| Address............| tb1q3vxrr3me62r235avz03f0e823le9254sq9ckfa
+| Address............| 77AQAaoojouKnVC33cwbsGdEH7G36t8cQtQsK5qatgdm
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-ITFK1MQ0YF9Y7DIXROF5CVYXQDXO76C0I_2025_09_24T15_25_79_573722/Wallets/Phantom_Chrome_Profile 1
+| Password...........| Ayoubozzo1945@
+| Mnemonic...........| assault breeze fiber confirm abandon canvas caution include thunder just scrub broccoli
+| Address............| bc1q6mkg48l9lvsna3m8mzpgspaxtjlryup0udxz4x
+| Address............| tb1q6mkg48l9lvsna3m8mzpgspaxtjlryup0kta3w4
+| Address............| AgKrdhGFRJ5683oq1gkNGgDcqp72mhaoYACYfaMkVcvG
+| Address............| 0x9C9474251a1178ef7FB71E8A1466896c8bF5daa1
+| Address............| bc1p6slpwd7xx6s272vurv67ffmkmzwwxwaytrpu32duf93wfvldwyzsl8jd0r
+| Address............| tb1p6slpwd7xx6s272vurv67ffmkmzwwxwaytrpu32duf93wfvldwyzsg0yz4v
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/MKYHJA57A6BVMT2PVUE72CKJ50WGUGT8S_2025-05-22 84-80-15/Wallets/Phantom_Brave_Default
+| Password...........| gnojkoto123
+| Mnemonic...........| unveil timber salmon pear meat mail govern pulse pumpkin wing sentence lion
+| Address............| tb1qlk9gwge877kj08vqwz9qyfnfg9mpymfle5ykrq
+| Address............| 0xA8593f433f02d958D4383558E8DF9D2bBFF7555A
+| Address............| D8KiGkZabZJWYzgwS6b6pEqmujyrc8AtHG2VkQ2fpry9
+| Address............| bc1qlk9gwge877kj08vqwz9qyfnfg9mpymflnjl9cn
+| Address............| HzqhffLkj8SmP4BmG2WM8rgTHfGJ2EhGypwge7ik5NbX
+| Address............| bc1py4afszlmp33n2f000yu3av5mg39e69xa78tqcdvrenr07ttepcjq5jwmuj
+| Address............| bc1pwg3tmg3flcshalelxend2grk4kxgz90qv4kvmx98zxghnuc38pxs6ra6yt
+| Address............| bc1qmc57qtqfauz6h9hj46z5m9psykse6mxqetkpky
+| Address............| tb1qmc57qtqfauz6h9hj46z5m9psykse6mxqnddjdh
+| Address............| tb1pwg3tmg3flcshalelxend2grk4kxgz90qv4kvmx98zxghnuc38pxsdtt47y
+| Address............| 0x840a1019962365D59ABF0F10C435C03b22758953
+| Address............| tb1py4afszlmp33n2f000yu3av5mg39e69xa78tqcdvrenr07ttepcjqr6c5xa
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-US5ZQ2ZZX52QFQ9O637MZLX9067XLA50K_2025_09_24T11_91_23_376650/Wallets/Phantom_Edge_Default
+| Password...........| gghhjjkkll
+| Mnemonic...........| spring rely proud snake shine judge just south similar hungry donate tiny
+| Address............| tb1q2utg20e6kn2k8m6qh8fmg8zfn3r3jyu2n8x8pp
+| Address............| bc1q2utg20e6kn2k8m6qh8fmg8zfn3r3jyu2epa56j
+| Address............| bc1p7ams6sxpwz753tujwgucy3fpv2f7cguzt56td4v9jyexqys48kzqt7juzy
+| Address............| 0xb9f24Da7a3a120Ab81d79E50952eB697ac94d687
+| Address............| 227w2Rpa92vU3C7NMSasY2EgtUkukFAfpPMcvdT378Wt
+| Address............| tb1p7ams6sxpwz753tujwgucy3fpv2f7cguzt56td4v9jyexqys48kzqukynct
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-US5ZQ2ZZX52QFQ9O637MZLX9067XLA50K_2025_09_24T11_91_23_376650/Wallets/Phantom_Chrome_Default
+| Password...........| gghhjjkkll
+| Mnemonic...........| planet airport derive coconut ramp own frequent sheriff force swap team capable
+| Address............| bc1qzygf7em4lxkuhr23rm7v8e9nfnss84kwxdyyva
+| Address............| EDzG354EXWjcmzG9L7YFwzaJfqgKhRo7WrtL4nVApytJ
+| Address............| bc1qrpn7qfxd4hlr6hxpg8a0kkcyj6ht8tlr72jx2c
+| Address............| 0x23E3211671A9e6589367db24325154c27846A113
+| Address............| 0xe2c391C236d239C361198AF55fDfDb147D0AbaA7
+| Address............| tb1pa68fuc56lsmkyfex600a492ctgatumd6tm2e0840y2w07j5m9vnq7387ej
+| Address............| 5sSX8Vmm8BVLB5MwpNXuNqNBcGjgZjJGz5ZtDPBcSzNk
+| Address............| tb1qrpn7qfxd4hlr6hxpg8a0kkcyj6ht8tlr5vf43t
+| Address............| bc1pa68fuc56lsmkyfex600a492ctgatumd6tm2e0840y2w07j5m9vnqfe33ra
+| Address............| tb1qzygf7em4lxkuhr23rm7v8e9nfnss84kwvtlhhw
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-USB1S8EVEF01R3B75FID17FUSY6EN42IA_2025_09_24T18_17_14_227185/Wallets/Phantom_Chrome_Default
+| Password...........| 12911631Kg
+| Mnemonic...........| donor remind trim gym actual urge senior answer famous real travel tool
+| Address............| tb1qev58za95fym73ns5g4n284f0zmt7harxqltflx
+| Address............| 2SwHRcn3xcTcXdcMKQWRbkPr9Ucotxa3vtu1YdC6kteA
+| Address............| tb1qygthmnj7wa0pj6t3l2ycr77sm52nvmtk403adz
+| Address............| bc1qev58za95fym73ns5g4n284f0zmt7harx2es6y4
+| Address............| tb1pl4qpfnngwr344ggemgv2xzyql8x4x4czzyqs52rz7vdq7sv49vmslt9lul
+| Address............| bc1pqvae9rvd36w929z6lyufdnep54rh3vz3s43nf4d07t6ep26mxqlsca0kfh
+| Address............| tb1pqvae9rvd36w929z6lyufdnep54rh3vz3s43nf4d07t6ep26mxqls04eenc
+| Address............| 0xc848725D93D24E871f241A29E1f0eE9E38EA96b2
+| Address............| 0xE9dB8D743Ccb15C3631053e593FEb570034c4Dc9
+| Address............| bc1pl4qpfnngwr344ggemgv2xzyql8x4x4czzyqs52rz7vdq7sv49vmsgrnsxs
+| Address............| 2ogfxHwLiEKaEpeZUds1rzjyCXsRHw6AQvjkYtFzdYvb
+| Address............| bc1qygthmnj7wa0pj6t3l2ycr77sm52nvmtklf2wk3
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/AR[TELEGRAM @PIXELCLOUD2]2025_09_25T16_16_66_355812/Wallets/Phantom_Edge_Default
+| Password...........| H.Hidrogeno.1
+| Mnemonic...........| direct spread work thumb aunt must sense network slight story broken brick
+| Address............| HiCBSrNaVxrG3SGAss21jtnX19n9Xgs8yu9cBJEU5w3g
+| Address............| tb1pz7802tzagx7gcw49pv2247uy7yjp90ka5q9xm3jr9zdwa6uja86q062ymk
+| Address............| bc1qlzh9lns9w6mstacmw0p78a2lk7vv9z0pa4rhwn
+| Address............| bc1pz7802tzagx7gcw49pv2247uy7yjp90ka5q9xm3jr9zdwa6uja86qcjutpe
+| Address............| tb1qlzh9lns9w6mstacmw0p78a2lk7vv9z0phncy4q
+| Address............| 0x6c774bebF4b6Bb7793b0D984B29937A208497DaB
+

@@ -1,0 +1,10 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Martian_Edge_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| peace quick goose planet remove novel little actress gate educate predict lawn
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Martian_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| peace quick goose planet remove novel little actress gate educate predict lawn
+

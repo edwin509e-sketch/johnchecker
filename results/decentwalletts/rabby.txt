@@ -1,0 +1,11 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Rabby_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| thrive thumb myself shift agree beauty elephant song edge believe worry draft
+| Address............| 0x1582ad4e5235479f9265e22553e06126d9f68019
+| Address............| 0xb29e1ba26c6f5e04ec6b2a0972ff90c5ade20340
+| Address............| 0x47c7be8611d44199179b61aec0a21b3489fd5d0e
+| Address............| 0x378a83e012338d624dbd693dec4056498aa6d970
+| Address............| 0x316454173e790ef47c47e5adddf0e748b67c3e29
+| Address............| 0x0c3e0251ad1acef5d1d5c10194d6d431ddc42f22
+

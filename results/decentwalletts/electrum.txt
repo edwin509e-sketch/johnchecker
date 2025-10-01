@@ -1,0 +1,13 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/SGI99HICXON2MQA3A5XRIDUWA6R81B8OH_2025-05-22 34-28-76/Wallets/Electrum/default_wallet
+| Password...........| kafb2394
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/BE[TELEGRAM @PIXELCLOUD2]2025_09_25T12_25_23_289688/Wallets/Electrum/default_wallet
+| Password...........| 12@Hueco@2006
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-RO2G2PAYB23MEB8AS8N51P94EUA5QJSAD_2025_09_24T16_03_27_807243/Wallets/Electrum/default_wallet
+| Password...........| Sebastian#11
+| Mnemonic...........| zprvAZt8xiWLJ8barupuxBkJDUB3sdWcSi1VrhA8UpNb9Bfv3hthJ2c4qUK85Lh8LsGpwMBUNDhCjiPXCHXwY2bNwX8V6TerUE2Y1vEUGYUqvNE
+

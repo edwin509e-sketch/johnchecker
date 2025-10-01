@@ -1,0 +1,12 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/PH6U435XE1RJLFABFIZEKREP8N1GI07P6_2025-05-22 23-62-05/Wallets/MetaMask_Brave_Default
+| Password...........| Gintoki24!
+| Mnemonic...........| roof weekend margin walk welcome notice connect aerobic weapon bike crater client
+| Address............| 0xd461835f527cdd20b5e2d5791fe424c3035f56fa
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-PT0VYVS7KCYNTS2W8D4ZSIJUNUKFY97A5_2025_09_24T14_79_08_317050/Wallets/MetaMask_Brave_Default
+| Password...........| Pedrosilva13.
+| Mnemonic...........| tonight slide shadow ski snack fee govern other near portion agree magic
+| Address............| 0x79f08f55446ff0ec7671624e3ed7cc09a36badd2
+

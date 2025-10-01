@@ -1,0 +1,11 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARATCCXJ7F8Q4ZSKQS4TD9LBV90PGSK24_2025-05-14 33-91-84/Wallets/Ronin Wallet_Chrome_Profile 1
+| Password...........| fb1bcdd9245b10d64ccd3d5a67b12e18ceb299c3187b72878c8e0345d511c9
+| Mnemonic...........| cattle despair still flight west expire document close net utility rather since
+| Address............| 0x1647eff029057cb4ae2e82768c6f4bb889b02f28
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Ronin Wallet_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| awesome salt change typical wreck bounce over indicate choice essay soft panic
+

@@ -1,0 +1,91 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/MetaMask_Chrome_Default
+| Password...........| 1Mperialism
+| Mnemonic...........| thrive thumb myself shift agree beauty elephant song edge believe worry draft
+| Address............| 0x316454173e790ef47c47e5adddf0e748b67c3e29
+| Address............| 0x1582ad4e5235479f9265e22553e06126d9f68019
+| Address............| 0x378a83e012338d624dbd693dec4056498aa6d970
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/MetaMask_Chrome_Profile 2
+| Password...........| 10132015
+| Mnemonic...........| thrive thumb myself shift agree beauty elephant song edge believe worry draft
+| Address............| 0x378a83e012338d624dbd693dec4056498aa6d970
+| Address............| 0x1582ad4e5235479f9265e22553e06126d9f68019
+| Address............| 0x316454173e790ef47c47e5adddf0e748b67c3e29
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARMHS441DHG30HXW3NVRP6ZVJQXVEIDBQ_2025-05-14 38-83-00/Wallets/MetaMask_Chrome_Default
+| Password...........| Catalinaybruno123
+| Mnemonic...........| setup find anger brush orbit rail desk favorite club runway flame priority
+| Address............| 0x1b4ff5526b1044452374f35fbab798d56f8d0a2b
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/CMQ9ZRFGV3VQJIFTHO20D76PP2EI9MBX5_2025-05-22 86-89-32/Wallets/MetaMask_Chrome_Default
+| Password...........| P@55w0rd$$
+| Mnemonic...........| saddle cheese sea future clinic agent front upgrade tennis industry science essence
+| Address............| 0xdecb309e82714488231db047ceb8c5b79c87a416
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARMHS441DHG30HXW3NVRP6ZVJQXVEIDBQ_2025-05-14 38-83-00/Wallets/MetaMask_Opera_Default
+| Password...........| Akasa123
+| Mnemonic...........| artwork sing hint first diary road volcano couch acquire strong entire margin
+| Address............| 0x4e4c357b78de43898359a5917e3ceb1f71a6be94
+| Address............| 0x0b3498c25626e9263ec7e8ca1b0c9b4c4efa799f
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-INB4IJ4Z8I85YLUFB9REN9QQW4TKHW6U6_2025_09_24T18_80_43_038864/Wallets/MetaMask_Opera GX Stable_Opera GX Stable
+| Password...........| manish@0143
+| Mnemonic...........| motor flash jacket nature move hard luggage tongue orange trigger elder night
+| Address............| 0xa804fe46077d1a835fa84f9db00ff60dbbd45d28
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-US1V2T4OI8TQIJZYUQ6L1KQVFMENIF0F6_2025_09_24T13_04_79_747624/Wallets/MetaMask_Chrome_Default
+| Password...........| Babylion2013
+| Mnemonic...........| observe never brave swear aunt style soldier unusual sting valid apology exile
+| Address............| 6DeYMhMu54eZMBA4tJDvsE6aFCEVC6zLkzKDcjvpeYhP
+| Address............| 0x03eef8a1df301cc91a4c0bb134d528d5384bc408
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-PT0VYVS7KCYNTS2W8D4ZSIJUNUKFY97A5_2025_09_24T14_79_08_317050/Wallets/MetaMask_Brave_Default
+| Password...........| Pedrosilva13.
+| Mnemonic...........| tonight slide shadow ski snack fee govern other near portion agree magic
+| Address............| 0x79f08f55446ff0ec7671624e3ed7cc09a36badd2
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/CMQ9ZRFGV3VQJIFTHO20D76PP2EI9MBX5_2025-05-22 86-89-32/Wallets/MetaMask_Edge_Default
+| Password...........| P@55w0rd
+| Mnemonic...........| cause slice harvest seek party urge crater end pioneer sentence funny theory
+| Address............| 0x98dfa39ea5c83ccf00b8fd11f31c117990af16db
+| Address............| 0x0a3aa1a656bcf94605617d0fde675569fa14fedf
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/ARATCCXJ7F8Q4ZSKQS4TD9LBV90PGSK24_2025-05-14 33-91-84/Wallets/MetaMask_Chrome_Profile 1
+| Password...........| 36132045emi
+| Mnemonic...........| dice profit door kitten salt manage warfare meat aisle receive abandon scatter
+| Address............| 0xfe9d1f5b50a68dbc6f094ed511e8032f698e1f23
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/EG6KMLRGGBX9V7Z3GNPZUB1VT78AL86Z4_2025-05-14 26-96-34/Wallets/MetaMask_Edge_Default
+| Password...........| Ksmenomak@98
+| Mnemonic...........| account display chalk young shiver way glide series author trend firm sun
+| Address............| 0x8c2314ba7ddfa78ed81ada59ae9dd4e983ec2665
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/VEBKN77G2LURB81KTCKW25VB3XMJ1L1U8_2025-05-22 66-83-53/Wallets/MetaMask_Edge_Default
+| Password...........| Dasilva159!
+| Mnemonic...........| acoustic buddy session rice fringe brisk twist kingdom canvas what chapter green
+| Address............| 0x05037aefbde41d342b63280507fb371c50637055
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TRU1FT9JNTWUMWO9EJX886JE3UHVXN229_2025-05-22 91-86-93/Wallets/MetaMask_Chrome_Default
+| Password...........| 159951+Sefa
+| Mnemonic...........| inhale song luxury ability nothing unhappy rival ritual almost runway hunt speed
+| Address............| 0xe3b4cb28954e5f328a10e72748249c416b3f26e6
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/PH6U435XE1RJLFABFIZEKREP8N1GI07P6_2025-05-22 23-62-05/Wallets/MetaMask_Brave_Default
+| Password...........| Gintoki24!
+| Mnemonic...........| roof weekend margin walk welcome notice connect aerobic weapon bike crater client
+| Address............| 0xd461835f527cdd20b5e2d5791fe424c3035f56fa
+

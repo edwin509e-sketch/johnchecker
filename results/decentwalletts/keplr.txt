@@ -1,0 +1,14 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Keplr_Edge_Default
+| Password...........| b'1Mperialism'
+| Mnemonic...........| promote also catalog crunch drastic machine trade lonely wreck night library mobile
+| Mnemonic...........| north rescue cycle spawn ice alter cabin tray confirm that rebel swamp swamp trend brief solution action helmet spirit lesson oyster typical hour exotic
+| Mnemonic...........| latin enroll fresh pluck drastic around lizard alone rose fit apart size
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Keplr_Chrome_Default
+| Password...........| b'1Mperialism'
+| Mnemonic...........| promote also catalog crunch drastic machine trade lonely wreck night library mobile
+| Mnemonic...........| north rescue cycle spawn ice alter cabin tray confirm that rebel swamp swamp trend brief solution action helmet spirit lesson oyster typical hour exotic
+| Mnemonic...........| latin enroll fresh pluck drastic around lizard alone rose fit apart size
+

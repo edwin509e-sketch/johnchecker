@@ -1,0 +1,16 @@
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Sui_Edge_Default
+| Password...........| imperial nassauer
+| Mnemonic...........| family retire dignity position beyond diesel silent trophy parade crunch chair usual
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-INB4IJ4Z8I85YLUFB9REN9QQW4TKHW6U6_2025_09_24T18_80_43_038864/Wallets/Sui_Opera GX Stable_Opera GX Stable
+| Password...........| manish@0143
+| Mnemonic...........| small clinic interest vendor require salmon brush asthma kitchen either tomorrow wine
+| Address............| 0x46a0b1fd28ed850ffb5a8919bea9cad0ba61c83fbdfd0412575d1ce7b91ca59e
+
++--------------------+--------------------------------------------------------------------+
+| Path...............| input/TELEGRAM-@UP_DAISYCLOUD-IDTJHW8ZLVR3CA3PFXDE2QTS2U5JDY2HS_2025_09_24T13_05_23_049620/Wallets/Sui_Chrome_Default
+| Password...........| imperial nassauer
+| Mnemonic...........| family retire dignity position beyond diesel silent trophy parade crunch chair usual
+
